@@ -14,7 +14,7 @@ The open-source MQTT broker software MOSQUITTO serves as the central network ent
 
 The figure below shows a possible infrastructure that can be built with the modified broker software: 
 
-
+![](Mosquitto-ELK.PNG)
 
 To insert log data into ElasticStack (ELK Stack) there exists an interface utility named Logstash. Logstash can be accessed via TCP and it best accepts JSON formatted information. There is no restriction on structure and size of this information. Therefore MOSQUITTO converts its log data into JSON format.
 
